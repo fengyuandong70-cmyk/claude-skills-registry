@@ -1,0 +1,43 @@
+{
+  "skill_name": "latex-assistant",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "我编译我的 LaTeX 文档时出现了中文字符无法显示的问题。这是我的 main.tex 文件内容，请帮我诊断并修复编译错误。",
+      "expected_output": "诊断出缺少ctex宏包的问题，提供修复方案：添加ctex宏包并将编译器改为XeLaTeX。",
+      "files": ["evals/files/broken_document.tex"],
+      "expectations": [
+        "诊断出文档缺少 ctex 宏包导致中文无法显示的问题",
+        "建议使用 XeLaTeX 编译中文文档",
+        "给出具体的代码修改方案（添加 \\usepackage[UTF8]{ctex}）",
+        "不删除或破坏用户原有的任何内容"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "我要在实验报告里记录电阻测量的数据，需要生成一个表格。数据如下：测量了5个不同电阻，每个测了3次，需要计算平均值和相对误差。帮我生成 LaTeX 表格代码。",
+      "expected_output": "生成使用booktabs美化的三线表，包含电阻编号、3次测量值、平均值、相对误差列，支持小数点对齐。",
+      "files": [],
+      "expectations": [
+        "使用 booktabs 宏包（\\toprule, \\midrule, \\bottomrule）",
+        "不使用竖线",
+        "使用 siunitx 的 S 列类型对齐数值的小数点",
+        "包含平均值和相对误差的计算列",
+        "生成可直接编译的完整代码片段"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "我有一个复杂的电动力学公式需要排版：电四极矩的张量形式 Q_{ij} = ∫(3x_i x_j - r²δ_{ij})ρ(r)dV，以及对应的势能表达式。帮我用 LaTeX 把这个公式排版得美观一些。",
+      "expected_output": "使用align环境排版公式，用合适的括号和间距，符号使用清晰。",
+      "files": [],
+      "expectations": [
+        "使用 align 或 equation 环境",
+        "用 \\mathrm 标记微分符号 d",
+        "使用合适的括号大小（\\left( \\right)）",
+        "积分号与微分元素之间有合理间距",
+        "代码可直接编译"
+      ]
+    }
+  ]
+}
