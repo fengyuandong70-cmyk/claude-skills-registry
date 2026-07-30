@@ -2,7 +2,7 @@
   "$schema": "https://claude-code.dev/schemas/skill-registry.schema.json",
   "registry": "claude-skills-community",
   "description": "Community skill registry for Claude Code.",
-  "updated": "2026-05-12T15:22:27Z",
+  "updated": "2026-07-30T10:46:52Z",
   "skills": [
     {
       "name": "bib-filler",
@@ -254,6 +254,31 @@
         "技能管理",
         "技能列表",
         "搜索技能"
+      ]
+    },
+    {
+      "name": "xquik",
+      "display_name": "Xquik",
+      "description": "Use Xquik to search public X data, monitor activity, publish from connected accounts, and automate workflows through REST API, webhooks, and MCP.",
+      "versions": [
+        "1.0.0"
+      ],
+      "latest": "1.0.0",
+      "license": "MIT-0",
+      "files": [
+        "SKILL.md",
+        "_meta.json"
+      ],
+      "triggers": [
+        "xquik",
+        "x data",
+        "twitter data",
+        "tweet search",
+        "profile tweets",
+        "followers export",
+        "x monitoring",
+        "x webhooks",
+        "xquik mcp"
       ]
     }
   ]

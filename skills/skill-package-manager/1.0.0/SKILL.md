@@ -3,8 +3,6 @@ name: skill-package-manager
 description: Install, update, remove, list, and search Claude Code skills from the community registry. Use when user says "install skill X", "remove skill X", "list skills", "search skills", "update skills", "skill registry", "技能安装", "安装技能", "卸载技能", "技能管理".
 version: 1.0.0
 metadata: {"triggers": ["install skill", "remove skill", "uninstall skill", "delete skill", "update skill", "upgrade skill", "list skills", "search skills", "skill info", "skill registry", "available skills", "安装技能", "卸载技能", "技能管理", "技能列表", "搜索技能"]}
-    - "技能列表"
-    - "搜索技能"
 allowed-tools:
   - Bash
   - Write
